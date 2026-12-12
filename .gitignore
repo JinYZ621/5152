@@ -1,0 +1,8 @@
+node_modules/
+dist/
+artifacts/
+vite.stdout.log
+vite.stderr.log
+*.zip
+.DS_Store
+Thumbs.db
